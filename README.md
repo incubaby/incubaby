@@ -11,7 +11,7 @@
         <div align="center">
 <b>8</b> steph , ⚣ male <br>
 <sup>audhd + anxiety</sup> <br>
-<a href="https://fluffle.cc/forty1">fluffle</a> <a href="https://atabook.org/abaddon">新book</a> <br>
+<a href="https://fluffle.cc/forty1">fluffle</a> <a href="https://abaddon.atabook.org">新book</a> <br>
  
 <div align="center">
 <details>
